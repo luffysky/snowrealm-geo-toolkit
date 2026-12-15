@@ -1,0 +1,45 @@
+<!-- Example draft generated 2026-12-15 with:
+     python3 skill/schema-generator/scripts/generate_schema.py \
+       --from-url https://blue-noren-sushi.vercel.app
+     Real scraped data (title/description/lang); the site has no
+     og:site_name, so Organization fields are TODO placeholders
+     that must be replaced with real data before use. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://blue-noren-sushi.vercel.app/#organization",
+      "name": "TODO: your organization name",
+      "url": "https://blue-noren-sushi.vercel.app/",
+      "logo": "TODO: https://your-site.example/logo.png",
+      "sameAs": [
+        "TODO: https://www.linkedin.com/company/your-company"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://blue-noren-sushi.vercel.app/#website",
+      "name": "藍簾壽司",
+      "url": "https://blue-noren-sushi.vercel.app/",
+      "publisher": {
+        "@id": "https://blue-noren-sushi.vercel.app/#organization"
+      },
+      "description": "藍簾壽司 — 深夜食堂風格的迴轉壽司放置合成遊戲：客人點餐、策略站點、收集養成。",
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blue-noren-sushi.vercel.app#webpage",
+      "url": "https://blue-noren-sushi.vercel.app",
+      "name": "藍簾壽司",
+      "isPartOf": {
+        "@id": "https://blue-noren-sushi.vercel.app/#website"
+      },
+      "description": "藍簾壽司 — 深夜食堂風格的迴轉壽司放置合成遊戲：客人點餐、策略站點、收集養成。",
+      "inLanguage": "zh-Hant"
+    }
+  ]
+}
+</script>

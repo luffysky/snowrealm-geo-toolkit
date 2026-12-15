@@ -1,0 +1,253 @@
+{
+  "tool": "AI Visibility Audit",
+  "version": "1.0.0",
+  "generated_at": "2026-12-15T11:24:43Z",
+  "site": {
+    "url": "https://blue-noren-sushi.vercel.app/",
+    "origin": "https://blue-noren-sushi.vercel.app",
+    "https": true,
+    "homepage_status": 200,
+    "robots": {
+      "present": false,
+      "ai_bots": {
+        "GPTBot": "unspecified",
+        "OAI-SearchBot": "unspecified",
+        "ChatGPT-User": "unspecified",
+        "ClaudeBot": "unspecified",
+        "Claude-User": "unspecified",
+        "PerplexityBot": "unspecified",
+        "Google-Extended": "unspecified",
+        "CCBot": "unspecified",
+        "Bytespider": "unspecified"
+      }
+    },
+    "sitemap": {
+      "present": false,
+      "url_count": 0,
+      "sample_urls": []
+    },
+    "llms": {
+      "present": false,
+      "bytes": 0,
+      "lines": 0,
+      "has_h1": false,
+      "has_blockquote_summary": false,
+      "sections": 0,
+      "links": 0
+    },
+    "pages_audited": 1
+  },
+  "scores": {
+    "overall": 65,
+    "categories": {
+      "Crawlability & AI access": 67,
+      "On-page SEO": 58,
+      "Structured data & entity": 58,
+      "Content extractability": 64,
+      "Technical basics": 88
+    },
+    "weights": {
+      "Crawlability & AI access": 0.3,
+      "On-page SEO": 0.25,
+      "Structured data & entity": 0.2,
+      "Content extractability": 0.15,
+      "Technical basics": 0.1
+    }
+  },
+  "findings": [
+    {
+      "category": "Structured data & entity",
+      "severity": "critical",
+      "title": "No JSON-LD structured data anywhere",
+      "evidence": "No application/ld+json blocks found on audited pages.",
+      "fix": "Add Organization/WebSite schema site-wide and Article, Product or FAQPage schema where relevant.",
+      "deduction": 30
+    },
+    {
+      "category": "Content extractability",
+      "severity": "major",
+      "title": "Very little extractable text per page",
+      "evidence": "Average effective word count: 2.",
+      "fix": "Add substantive, self-contained explanatory text; AI answers quote pages that state facts plainly.",
+      "deduction": 20
+    },
+    {
+      "category": "On-page SEO",
+      "severity": "major",
+      "title": "Pages with no H1",
+      "evidence": "1/1 audited pages. Examples: https://blue-noren-sushi.vercel.app/",
+      "fix": "Add exactly one H1 that states the page topic in plain words.",
+      "deduction": 12
+    },
+    {
+      "category": "Technical basics",
+      "severity": "major",
+      "title": "Weak internal linking",
+      "evidence": "Most audited pages link to no other page on the site.",
+      "fix": "Link related pages together with descriptive anchor text so crawlers and AI can map your topic coverage.",
+      "deduction": 12
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "major",
+      "title": "No sitemap.xml found",
+      "evidence": "GET /sitemap.xml did not return a usable sitemap.",
+      "fix": "Publish /sitemap.xml listing canonical URLs and reference it from robots.txt.",
+      "deduction": 10
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "major",
+      "title": "No llms.txt found",
+      "evidence": "GET /llms.txt did not return 200.",
+      "fix": "Add /llms.txt: H1 site name, one-line blockquote summary, then sections linking your most important pages.",
+      "deduction": 10
+    },
+    {
+      "category": "On-page SEO",
+      "severity": "major",
+      "title": "Titles outside the 15-65 character range",
+      "evidence": "1/1 audited pages. Examples: https://blue-noren-sushi.vercel.app/",
+      "fix": "Rewrite titles to be descriptive but not truncated in results.",
+      "deduction": 8
+    },
+    {
+      "category": "On-page SEO",
+      "severity": "major",
+      "title": "Pages missing canonical link",
+      "evidence": "1/1 audited pages. Examples: https://blue-noren-sushi.vercel.app/",
+      "fix": "Add <link rel=\"canonical\"> pointing to the preferred URL.",
+      "deduction": 8
+    },
+    {
+      "category": "On-page SEO",
+      "severity": "major",
+      "title": "Incomplete Open Graph tags",
+      "evidence": "1/1 audited pages. Examples: https://blue-noren-sushi.vercel.app/",
+      "fix": "Add og:title, og:description and og:image for rich previews.",
+      "deduction": 8
+    },
+    {
+      "category": "On-page SEO",
+      "severity": "major",
+      "title": "Meta descriptions outside the 50-170 character range",
+      "evidence": "1/1 audited pages. Examples: https://blue-noren-sushi.vercel.app/",
+      "fix": "Tighten descriptions to one or two complete sentences.",
+      "deduction": 6
+    },
+    {
+      "category": "Content extractability",
+      "severity": "minor",
+      "title": "Low text-to-HTML ratio",
+      "evidence": "Average text/HTML ratio: 0.9%.",
+      "fix": "Heavy markup with little text (often JS-rendered shells) is hard for crawlers; server-render main content.",
+      "deduction": 10
+    },
+    {
+      "category": "Structured data & entity",
+      "severity": "minor",
+      "title": "No author signals",
+      "evidence": "No author meta tags found on audited pages.",
+      "fix": "Add visible bylines plus author schema; named authors support E-E-A-T and AI citation trust.",
+      "deduction": 6
+    },
+    {
+      "category": "Structured data & entity",
+      "severity": "minor",
+      "title": "No publish/update date signals",
+      "evidence": "No article:published_time meta or <time> elements found.",
+      "fix": "Show and mark up publish/update dates; freshness matters for AI answers.",
+      "deduction": 6
+    },
+    {
+      "category": "Content extractability",
+      "severity": "minor",
+      "title": "No lists or tables found",
+      "evidence": "Audited pages contain no <ul>/<ol>/<table>.",
+      "fix": "Use lists/tables for steps, specs and comparisons — AI answers preferentially extract structured facts.",
+      "deduction": 6
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "minor",
+      "title": "No robots.txt found",
+      "evidence": "GET /robots.txt did not return 200.",
+      "fix": "Add a robots.txt that explicitly allows AI search/user bots and points to your sitemap.",
+      "deduction": 5
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "minor",
+      "title": "OAI-SearchBot access is unspecified",
+      "evidence": "No robots.txt rule mentions OAI-SearchBot or a wildcard group.",
+      "fix": "Add an explicit Allow group for OAI-SearchBot so access does not depend on defaults.",
+      "deduction": 2
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "minor",
+      "title": "ChatGPT-User access is unspecified",
+      "evidence": "No robots.txt rule mentions ChatGPT-User or a wildcard group.",
+      "fix": "Add an explicit Allow group for ChatGPT-User so access does not depend on defaults.",
+      "deduction": 2
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "minor",
+      "title": "Claude-User access is unspecified",
+      "evidence": "No robots.txt rule mentions Claude-User or a wildcard group.",
+      "fix": "Add an explicit Allow group for Claude-User so access does not depend on defaults.",
+      "deduction": 2
+    },
+    {
+      "category": "Crawlability & AI access",
+      "severity": "minor",
+      "title": "PerplexityBot access is unspecified",
+      "evidence": "No robots.txt rule mentions PerplexityBot or a wildcard group.",
+      "fix": "Add an explicit Allow group for PerplexityBot so access does not depend on defaults.",
+      "deduction": 2
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://blue-noren-sushi.vercel.app/",
+      "title": "藍簾壽司",
+      "title_length": 4,
+      "meta_description": "藍簾壽司 — 深夜食堂風格的迴轉壽司放置合成遊戲：客人點餐、策略站點、收集養成。",
+      "meta_description_length": 40,
+      "h1_count": 0,
+      "h1_texts": [],
+      "h2_count": 0,
+      "h3_count": 0,
+      "canonical": null,
+      "lang": "zh-Hant",
+      "viewport": true,
+      "robots_meta": "",
+      "og_title": false,
+      "og_description": false,
+      "og_image": false,
+      "jsonld_types": [],
+      "images": 0,
+      "images_missing_alt": 0,
+      "word_count": 1,
+      "cjk_chars": 4,
+      "effective_words": 2,
+      "text_bytes": 12,
+      "html_bytes": 1272,
+      "internal_links": 0,
+      "external_links": 0,
+      "lists": 0,
+      "tables": 0,
+      "author_signal": false,
+      "date_signal": false,
+      "status": 200,
+      "elapsed_ms": 567,
+      "error": null
+    }
+  ],
+  "limits": [
+    "Checks public HTML/robots/sitemap/llms.txt only; no ranking, traffic or keyword data is measured or implied.",
+    "JavaScript-rendered content may be under-counted.",
+    "Scores are a transparent heuristic, not a search-engine metric."
+  ]
+}

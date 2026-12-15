@@ -1,0 +1,28 @@
+GEO Toolkit — Community Edition (free tier; 5 agent skills:
+ai-visibility-audit, ai-robots-manager, llms-txt-generator,
+schema-generator, answer-ready-content)
+Copyright (c) 2026 SnowRealm. All rights reserved.
+
+LICENSE GRANT
+You may:
+  - Install and use these skills on your own machines and agent setups.
+  - Use them commercially, including auditing client websites and
+    delivering, selling or publishing the reports, robots.txt files,
+    llms.txt files, structured data and rewritten content they help
+    you produce. Outputs you generate are yours.
+  - Modify the skills for your own internal use.
+  - Redistribute this Community edition package, unmodified and free of
+    charge, with this license included.
+
+You may not:
+  - Sell, resell or sublicense the skill package itself (SKILL.md
+    files, scripts, references), in whole or in substantial part, or
+    charge for redistribution of this free Community edition.
+  - Include any of these skills in a competing skill bundle,
+    marketplace listing or template product.
+  - Remove this license or copyright notices from your copy.
+
+The skills are provided "as is", without warranty of any kind. Audit
+and extractability scores are heuristics based on public technical
+signals; they do not guarantee search rankings, traffic, or citation
+by any AI product.

@@ -12,7 +12,7 @@ description, and emits llms.txt in the format proposed at llmstxt.org:
 
     ## Section
 
-    - [Page title](https://example.com/page): Page description
+    - [Page title](https://YOUR-SITE-URL/page): Page description
 
 Python 3 standard library only — no installs, no API key.
 

@@ -411,6 +411,12 @@ def render_markdown(report):
              "",
              f"- Input: `{report['input']}` ({report['input_kind']})",
              f"- **Score: {report['score']}/100 (grade {report['grade']})**",
+             "- Scope: this score measures ONLY how extractable this "
+             "one page/article is as an AI answer (answer-first "
+             "structure, headings, lists/tables, length, author/date "
+             "signals). It does not measure site-wide technical "
+             "readiness, so it can be much lower than the audit "
+             "overall score for the same site.",
              f"- Word count (CJK-aware): "
              f"{report['metrics']['word_count_cjk_aware']}",
              "",

@@ -8,7 +8,7 @@ llms.txt是一個放在網站根目錄的純文字檔案，用 Markdown 整理�
 
 ## llms.txt 和 robots.txt 有什麼不同？
 
-robots.txt是給爬蟲看的權限檔案，決定誰可以抓哪些頁面；llms.txt是內容摘要，告訴 AI 系統哪些頁面最重要。根據 [llmstxt.org](https://llmstxt.org) 的提案說明，這個檔案應該用簡短描述連結到網站的核心頁面，而不是列出全部網址。權限設定可參考 [robots.txt AI 爬蟲設定指南](https://example.com/robots-guide)。
+robots.txt是給爬蟲看的權限檔案，決定誰可以抓哪些頁面；llms.txt是內容摘要，告訴 AI 系統哪些頁面最重要。根據 [llmstxt.org](https://llmstxt.org) 的提案說明，這個檔案應該用簡短描述連結到網站的核心頁面，而不是列出全部網址。權限設定可參考 [robots.txt AI 爬蟲設定指南](https://YOUR-SITE-URL/robots-guide)。
 
 | 檔案 | 用途 | 放在哪裡 |
 |---|---|---|
@@ -20,7 +20,7 @@ robots.txt是給爬蟲看的權限檔案，決定誰可以抓哪些頁面；llms
 
 - 第一行用一句話說明網站是做什麼的。
 - 列出核心頁面連結，每個連結附一句簡短描述。
-- 把檔案放到網站根目錄，網址就是 https://example.com/llms.txt。
+- 把檔案放到網站根目錄，網址就是 https://YOUR-SITE-URL/llms.txt。
 - 網站大改版時同步更新，避免摘要和實際內容脫節。
 
 目前採用率仍在早期階段：[需補真實數據：主要網站採用 llms.txt 的比例與資料來源]。即使如此，先放一份正確的摘要，之後 AI 系統開始讀取時就不必補做。

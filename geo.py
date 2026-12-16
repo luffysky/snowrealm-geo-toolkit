@@ -13,33 +13,35 @@ Usage:
 Replace YOUR-SITE-URL with the site you want to check.
 """
 
+import hashlib
 import subprocess
 import sys
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.0.2"
 BUNDLE_ROOT = Path(__file__).resolve().parent
 
 # command -> (script path relative to bundle root, one-line description)
 COMMANDS = {
+    "install-plus": ("install_skills.py", "Install the five Community skills into Claude Code/Codex/Cursor/Windsurf"),
     "audit": (
-        "ai-visibility-audit/scripts/audit.py",
+        "skill/ai-visibility-audit/scripts/audit.py",
         "Audit a site's SEO + GEO (AI-search) visibility, scored 0-100",
     ),
     "robots": (
-        "ai-robots-manager/scripts/manage_ai_robots.py",
+        "skill/ai-robots-manager/scripts/manage_ai_robots.py",
         "Generate/merge robots.txt AI-crawler rules (open/search-only/closed)",
     ),
     "llms": (
-        "llms-txt-generator/scripts/generate_llms_txt.py",
+        "skill/llms-txt-generator/scripts/generate_llms_txt.py",
         "Generate a standards-format llms.txt from a site's sitemap",
     ),
     "schema": (
-        "schema-generator/scripts/generate_schema.py",
+        "skill/schema-generator/scripts/generate_schema.py",
         "Generate validated JSON-LD structured data (never invents ratings/prices)",
     ),
     "content": (
-        "answer-ready-content/scripts/check_extractability.py",
+        "skill/answer-ready-content/scripts/check_extractability.py",
         "Score a page/article for AI-answer extractability, 0-100",
     ),
 }
@@ -51,6 +53,7 @@ Usage:
   geo <command> [arguments...]
   geo --help | geo help        show this help
   geo --version                show version
+  geo verify-package           check files against MANIFEST.sha256
   geo <command> --help         show that command's own options
 
 Commands:
@@ -76,6 +79,13 @@ Without installing, run it as:  python3 geo.py <command> ...
 
 
 def main(argv):
+    import os
+    os.environ.setdefault("PYTHONUTF8", "1")
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     if not argv or argv[0] in ("--help", "-h", "help"):
         print(HELP)
         return 0
@@ -83,6 +93,25 @@ def main(argv):
         print("geo (GEO Toolkit) {}".format(VERSION))
         return 0
 
+    if argv[0] == "verify-package":
+        manifest = BUNDLE_ROOT / "MANIFEST.sha256"
+        if not manifest.is_file():
+            print("geo: MANIFEST.sha256 not found", file=sys.stderr); return 1
+        bad, checked = [], 0
+        for line in manifest.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"): continue
+            digest, _, rel = line.partition("  ")
+            target = BUNDLE_ROOT / rel; checked += 1
+            if not target.is_file(): bad.append("missing: " + rel)
+            elif hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+                bad.append("modified: " + rel)
+        if bad:
+            print("Package integrity FAILED ({} problem(s) of {} files):".format(len(bad), checked))
+            for b in bad: print("  " + b)
+            return 1
+        print("Package integrity OK: {} files match MANIFEST.sha256.".format(checked))
+        return 0
     command, args = argv[0], argv[1:]
     if command not in COMMANDS:
         print("geo: unknown command '{}'".format(command), file=sys.stderr)
@@ -93,7 +122,7 @@ def main(argv):
     script = BUNDLE_ROOT / COMMANDS[command][0]
     if not script.is_file():
         print("geo: script not found: {}".format(script), file=sys.stderr)
-        print("Keep geo.py in the bundle root, next to the skill folders.",
+        print("Keep geo.py in the bundle root, next to the skill/ folder.",
               file=sys.stderr)
         return 2
 

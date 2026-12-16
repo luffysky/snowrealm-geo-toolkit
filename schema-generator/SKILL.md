@@ -1,6 +1,6 @@
 ---
 name: schema-generator
-description: Generate Schema.org JSON-LD structured data (Organization, WebSite, WebPage, Article, FAQPage, Product, BreadcrumbList, LocalBusiness) from a JSON config or as a draft scraped from a live URL, with validation warnings. Use when the user asks to add structured data / schema markup / JSON-LD to a site or page, or wants FAQ, product, article, breadcrumb or local-business schema. Triggers include "add schema markup", "generate JSON-LD", "structured data for my site", "FAQ schema", "產生結構化資料", "幫網站加 Schema", "FAQ 結構化資料", "生成结构化数据", "给网站加 Schema", "FAQ 结构化数据".
+description: Generate Schema.org JSON-LD structured data (Organization, WebSite, WebPage, Article, FAQPage, Product, BreadcrumbList, LocalBusiness) from a JSON config or as a draft scraped from a live URL, with validation warnings. Use when the user asks to add structured data / schema markup / JSON-LD to a site or page, or wants FAQ, product, article, breadcrumb or local-business schema. Triggers include "add schema markup", "generate JSON-LD", "structured data for my site", "FAQ schema", "產生結構化資料", "幫網站加 Schema", "FAQ 結構化資料", "生成结构化数据", "给网站加 Schema", "FAQ 结构化数据". Not for the 20 extended types or industry recipes — use geo-schema-plus (Plus) instead.
 ---
 
 # Schema Generator (JSON-LD Structured Data)
@@ -54,8 +54,8 @@ config with the user: one object, or a list of objects, each with
 ```json
 [
   {"@type": "Organization", "name": "Acme Studio",
-   "url": "https://example.com",
-   "logo": "https://example.com/logo.png",
+   "url": "https://YOUR-SITE-URL",
+   "logo": "https://YOUR-SITE-URL/logo.png",
    "sameAs": ["https://www.linkedin.com/company/acme"]},
   {"@type": "FAQPage", "mainEntity": [
     {"question": "Do you ship abroad?", "answer": "Yes, worldwide."}]}

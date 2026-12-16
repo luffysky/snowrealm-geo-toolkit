@@ -13,7 +13,7 @@ One JSON object, or a list of objects. Each object names a supported
 `@type` plus its fields:
 
 ```json
-{"@type": "Organization", "name": "Acme Studio", "url": "https://example.com"}
+{"@type": "Organization", "name": "Acme Studio", "url": "https://YOUR-SITE-URL"}
 ```
 
 The wrapper form `{"type": "Organization", "data": {"name": "..."}}`
@@ -47,15 +47,15 @@ replace every value with real, confirmed data.
 [
   {"@type": "Organization",
    "name": "Acme Studio (fictional example)",
-   "url": "https://example.com",
-   "logo": "https://example.com/logo.png",
+   "url": "https://YOUR-SITE-URL",
+   "logo": "https://YOUR-SITE-URL/logo.png",
    "sameAs": ["https://www.linkedin.com/company/acme-example"],
-   "email": "hello@example.com"},
+   "email": "hello@your-domain.example"},
   {"@type": "WebSite",
    "name": "Acme Studio",
-   "url": "https://example.com",
+   "url": "https://YOUR-SITE-URL",
    "description": "Booking websites for small clinics.",
-   "searchUrlTemplate": "https://example.com/search?q={query}"}
+   "searchUrlTemplate": "https://YOUR-SITE-URL/search?q={query}"}
 ]
 ```
 
@@ -65,13 +65,13 @@ replace every value with real, confirmed data.
 {"@type": "Article",
  "headline": "How online booking reduces no-shows",
  "description": "What 120 clinics learned after adding LINE reminders.",
- "image": "https://example.com/images/booking.jpg",
+ "image": "https://YOUR-SITE-URL/images/booking.jpg",
  "author": "Jane Chen",
  "publisher": {"@type": "Organization", "name": "Acme Studio",
                "logo": {"@type": "ImageObject",
-                        "url": "https://example.com/logo.png"}},
+                        "url": "https://YOUR-SITE-URL/logo.png"}},
  "datePublished": "2026-01-15",
- "url": "https://example.com/blog/booking-no-shows"}
+ "url": "https://YOUR-SITE-URL/blog/booking-no-shows"}
 ```
 
 ### FAQPage
@@ -92,12 +92,12 @@ replace every value with real, confirmed data.
 {"@type": "Product",
  "name": "Clinic Booking Package",
  "description": "Website with online appointment booking and reminders.",
- "image": "https://example.com/images/package.jpg",
+ "image": "https://YOUR-SITE-URL/images/package.jpg",
  "brand": "Acme Studio",
  "price": 48000,
  "priceCurrency": "TWD",
  "availability": "InStock",
- "url": "https://example.com/pricing"}
+ "url": "https://YOUR-SITE-URL/pricing"}
 ```
 
 Omit `price`/`priceCurrency` entirely if the price is not public or
@@ -109,9 +109,9 @@ invent one.
 ```json
 {"@type": "BreadcrumbList",
  "items": [
-   {"name": "Home", "url": "https://example.com/"},
-   {"name": "Services", "url": "https://example.com/services"},
-   {"name": "Booking websites", "url": "https://example.com/services/booking"}
+   {"name": "Home", "url": "https://YOUR-SITE-URL/"},
+   {"name": "Services", "url": "https://YOUR-SITE-URL/services"},
+   {"name": "Booking websites", "url": "https://YOUR-SITE-URL/services/booking"}
  ]}
 ```
 
@@ -120,7 +120,7 @@ invent one.
 ```json
 {"@type": "LocalBusiness",
  "name": "Acme Studio (fictional example)",
- "url": "https://example.com",
+ "url": "https://YOUR-SITE-URL",
  "telephone": "+886-2-0000-0000",
  "priceRange": "$$",
  "address": {"streetAddress": "1 Example Road",

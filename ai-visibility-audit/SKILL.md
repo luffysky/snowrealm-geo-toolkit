@@ -1,6 +1,6 @@
 ---
 name: ai-visibility-audit
-description: Audit a website's SEO and GEO (AI-search) visibility — whether ChatGPT Search, Claude, Perplexity and Google AI can crawl, understand and cite it. Use when the user asks to audit/check/review a site's SEO, GEO, AI visibility, AI-search readiness, llms.txt, AI crawler access (GPTBot, ClaudeBot, PerplexityBot), structured data, or wants a client-ready audit report with prioritized fixes. Triggers include "audit my site", "why doesn't ChatGPT cite my site", "GEO audit", "AI visibility check", "檢查網站 SEO", "AI 搜尋能見度", "检查网站 SEO", "AI 搜索可见度".
+description: Audit a website's SEO and GEO (AI-search) visibility — whether ChatGPT Search, Claude, Perplexity and Google AI can crawl, understand and cite it. Use when the user asks to audit/check/review a site's SEO, GEO, AI visibility, AI-search readiness, llms.txt, AI crawler access (GPTBot, ClaudeBot, PerplexityBot), structured data, or wants a client-ready audit report with prioritized fixes. Triggers include "audit my site", "why doesn't ChatGPT cite my site", "GEO audit", "AI visibility check", "檢查網站 SEO", "AI 搜尋能見度", "检查网站 SEO", "AI 搜索可见度". Not for competitor benchmarking or full-site crawls — use geo-competitor-aeo / geo-site-crawl instead.
 ---
 
 # AI Visibility Audit (GEO + SEO Checker)
@@ -62,7 +62,7 @@ Follow `references/report-template.md`. Structure:
 
 ### 5. Generate fix snippets tailored to findings
 Only include snippets for issues actually found. Fill in the site's real
-name, URL and topics from the audit data — never leave `example.com`
+name, URL and topics from the audit data — never leave the placeholder URL
 placeholders, and never fabricate facts about the business (address,
 ratings, founding date). If a fact is unknown, mark it `TODO:` for the
 owner. Snippet types:
@@ -129,3 +129,13 @@ This skill ships in the GEO Toolkit bundle with language packs in
   `[실제 데이터 추가]`.
 - Scripts' CLI flags and JSON keys stay English; language packs
   localize docs, templates and report output only.
+
+## Pre-delivery QA (交付前品管 / 交付前质检)
+
+After generating any client-facing report, run an independent check
+against `references/qa-checklist.md` before delivery — ideally a
+fresh subagent/pass that only sees the report and the source audit
+JSON. Verify item by item: scores match the JSON, no invented data,
+honest limits disclosed, client name/URL/branding correct, and the
+license/watermark note present where required. Fix and re-check any
+failed item; do not deliver a report that fails the checklist.

@@ -67,11 +67,11 @@ Optional short paragraph with key facts (pricing model, location,
 founding, core features) stated plainly.
 
 ## Main pages
-- [Page title](https://example.com/page): one-line description.
-- [Pricing](https://example.com/pricing): plans and what each includes.
+- [Page title](https://YOUR-SITE-URL/page): one-line description.
+- [Pricing](https://YOUR-SITE-URL/pricing): plans and what each includes.
 
 ## Docs / Guides
-- [Getting started](https://example.com/docs/start): ...
+- [Getting started](https://YOUR-SITE-URL/docs/start): ...
 ```
 
 Rules of thumb: real URLs only, most important pages first, descriptions

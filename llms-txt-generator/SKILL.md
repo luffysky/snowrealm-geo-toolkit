@@ -1,6 +1,6 @@
 ---
 name: llms-txt-generator
-description: Generate an llms.txt file for a website so AI tools and answer engines can quickly find its most important pages. Reads the site's sitemap.xml (including sitemap indexes and robots.txt-declared sitemaps), falls back to homepage links, and emits the llmstxt.org format grouped by section. Use when the user asks to create, generate, write or update an llms.txt, or asks what to put in one. Triggers include "generate an llms.txt", "create llms.txt for my site", "llms.txt generator", "產生 llms.txt", "幫我的網站產生 llms.txt", "llms.txt 怎麼寫", "生成 llms.txt", "给我的网站生成 llms.txt", "llms.txt 怎么写".
+description: Generate an llms.txt file for a website so AI tools and answer engines can quickly find its most important pages. Reads the site's sitemap.xml (including sitemap indexes and robots.txt-declared sitemaps), falls back to homepage links, and emits the llmstxt.org format grouped by section. Use when the user asks to create, generate, write or update an llms.txt, or asks what to put in one. Triggers include "generate an llms.txt", "create llms.txt for my site", "llms.txt generator", "產生 llms.txt", "幫我的網站產生 llms.txt", "llms.txt 怎麼寫", "生成 llms.txt", "给我的网站生成 llms.txt", "llms.txt 怎么写". Not for robots.txt crawler policy — use ai-robots-manager instead.
 ---
 
 # llms.txt Generator

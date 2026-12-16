@@ -109,10 +109,10 @@ difference.
 | Tier | Price | Adds |
 |---|---|---|
 | **Community** | Free | This repo: 5 skills, CLI, 5 language packs, full audit → fix → re-audit |
-| Plus | US$4.9 — coming soon | One-click installers, ~20 schema types, vertical recipes, report themes, marketing starter (topic map, title/meta copy, social repurposing, FAQ/answer blocks) |
-| Pro | US$9.9 — coming soon | Full-site crawl 100+ pages, JS-render diff, competitor comparison, history diff, CI mode, citation checks |
-| Pro+ | US$19.9 — coming soon | White-label PDF reports, client management, scheduled re-audits, marketing delivery (content calendar, white-label marketing report, ad copy), AEO report section |
-| Enterprise | US$39.9 — coming soon | Pro+ features plus multi-seat license and priority support |
+| Plus | [US$4.9 on Gumroad](https://snowrealm.gumroad.com/l/geo-toolkit-plus) | One-click installers, ~20 schema types, vertical recipes, report themes, marketing starter (topic map, title/meta copy, social repurposing, FAQ/answer blocks) |
+| Pro | [US$9.9 on Gumroad](https://snowrealm.gumroad.com/l/geo-toolkit-pro) | Full-site crawl 100+ pages, JS-render diff, competitor comparison, history diff, CI mode, citation checks |
+| Pro+ | [US$19.9 on Gumroad](https://snowrealm.gumroad.com/l/geo-toolkit-pro-plus) | White-label PDF reports, client management, scheduled re-audits, marketing delivery (content calendar, white-label marketing report, ad copy), AEO report section |
+| Studio | [US$39.9 on Gumroad](https://snowrealm.gumroad.com/l/geo-toolkit-studio) | All Pro+ features plus 10-seat same-company license, priority support, custom-pack template, onboarding document, per-buyer signed license key |
 
 Mainland China: the Community edition is the same free zip. Paid
 features are sold as modules under the SkillPay ¥50 cap (Plus as one

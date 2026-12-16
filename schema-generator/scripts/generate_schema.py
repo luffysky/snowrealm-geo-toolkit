@@ -12,14 +12,14 @@ Config format (one object, or a list of objects). Each object names a
 supported "@type" plus its fields, using Schema.org field names:
 
     {"@type": "Organization", "name": "Acme Studio",
-     "url": "https://example.com", "logo": "https://example.com/logo.png",
+     "url": "https://YOUR-SITE-URL", "logo": "https://YOUR-SITE-URL/logo.png",
      "sameAs": ["https://www.linkedin.com/company/acme"]}
 
     [{"@type": "FAQPage", "mainEntity": [
         {"question": "Do you ship abroad?", "answer": "Yes, worldwide."}]},
      {"@type": "BreadcrumbList", "items": [
-        {"name": "Home", "url": "https://example.com/"},
-        {"name": "Pricing", "url": "https://example.com/pricing"}]}]
+        {"name": "Home", "url": "https://YOUR-SITE-URL/"},
+        {"name": "Pricing", "url": "https://YOUR-SITE-URL/pricing"}]}]
 
 (The wrapper form {"type": "...", "data": {...}} is also accepted.)
 

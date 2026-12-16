@@ -7,7 +7,7 @@ spec — when in doubt, the proposal site wins.
 ## What it is
 
 `llms.txt` is a Markdown file placed at a site's root
-(`https://example.com/llms.txt`) that gives AI tools and agents a
+(`https://YOUR-SITE-URL/llms.txt`) that gives AI tools and agents a
 curated, human-readable map of the site's most important content. It
 complements `robots.txt` (crawl permissions) and `sitemap.xml` (an
 exhaustive URL list for search engines); it replaces neither.
@@ -31,7 +31,7 @@ The file is Markdown with a specific structure, in this order:
    instructions for AI readers. Keep it brief.
 4. **H2 sections with link lists:** each `## Section` contains a
    Markdown list of links in the form
-   `- [Page title](https://example.com/page): One-sentence description`
+   `- [Page title](https://YOUR-SITE-URL/page): One-sentence description`
    The `: description` part is optional but recommended — it tells the
    reader why the page matters without fetching it.
 5. **`## Optional` section (convention):** secondary material that can
@@ -86,23 +86,23 @@ The business below is fictional and shown only to illustrate format.
 
 ## Main
 
-- [Acme Studio](https://example.com/): Overview of services and recent work.
-- [Pricing](https://example.com/pricing): Fixed-price packages and what each includes.
-- [About](https://example.com/about): Team, location and company history.
+- [Acme Studio](https://YOUR-SITE-URL/): Overview of services and recent work.
+- [Pricing](https://YOUR-SITE-URL/pricing): Fixed-price packages and what each includes.
+- [About](https://YOUR-SITE-URL/about): Team, location and company history.
 
 ## Services
 
-- [Clinic booking websites](https://example.com/services/booking): Online appointment booking with LINE reminders.
-- [Website maintenance](https://example.com/services/maintenance): Monthly updates, backups and security checks.
+- [Clinic booking websites](https://YOUR-SITE-URL/services/booking): Online appointment booking with LINE reminders.
+- [Website maintenance](https://YOUR-SITE-URL/services/maintenance): Monthly updates, backups and security checks.
 
 ## Docs
 
-- [Getting started](https://example.com/docs/getting-started.md): How a project runs, week by week.
-- [FAQ](https://example.com/docs/faq.md): Timelines, revisions and payment terms.
+- [Getting started](https://YOUR-SITE-URL/docs/getting-started.md): How a project runs, week by week.
+- [FAQ](https://YOUR-SITE-URL/docs/faq.md): Timelines, revisions and payment terms.
 
 ## Optional
 
-- [Blog archive](https://example.com/blog): Older articles and announcements.
+- [Blog archive](https://YOUR-SITE-URL/blog): Older articles and announcements.
 ```
 
 ## Maintenance

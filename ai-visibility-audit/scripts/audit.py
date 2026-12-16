@@ -26,7 +26,7 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
-VERSION = "1.0.0"
+VERSION = "1.0.2"
 USER_AGENT = (
     f"AIVisibilityAudit/{VERSION} (+https://example.invalid/ai-visibility-audit; "
     "polite one-off audit requested by site owner or their consultant)"
@@ -728,6 +728,14 @@ def render_markdown(report: dict) -> str:
         f"{site['pages_audited']} · Tool v{report['version']}",
         "",
         f"## Overall score: {scores['overall']}/100",
+        "",
+        "> Scope: this overall score measures technical AI-visibility "
+        "readiness of the audited pages (crawler access, on-page SEO, "
+        "structured data, content extractability signals, technical "
+        "health). It is not a content-quality grade, a brand-entity "
+        "completeness score, or a ranking/citation measurement, so it "
+        "can differ from the content extractability score and the "
+        "entity check on the same site.",
         "",
         "| Category | Score | Weight |",
         "|---|---|---|",
